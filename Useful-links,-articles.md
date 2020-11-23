@@ -4,3 +4,4 @@
 * [ESLint Expo TS setup](https://www.dwastudio.fr/article/demarrer-react-native-avec-expo-typescript-eslint/)
 * [DBDiagram.io](https://dbdiagram.io/home)
 * [Firebase Auth CI](https://firebase.google.com/docs/cli#cli-ci-systems)
+* [Typescript Book](https://basarat.gitbook.io/typescript/)
